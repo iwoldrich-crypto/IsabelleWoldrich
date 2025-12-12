@@ -1,0 +1,95 @@
+#circles {
+    background-image: url("../image/wallpaper-circles.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 400px; 
+    width: 100%;
+    margin-bottom: 70px;
+}
+
+.navbar-light {
+    color: rgb(139, 166, 189);
+    background-color: aliceblue;
+    font-family: "Lucida Console", "Courier New", monospace;
+    
+}
+
+body {
+    margin: 0;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: aliceblue;
+}
+h1 {
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+    color: rgb(66, 138, 201);
+    font-size: 5vw;
+    margin-bottom: 70px;
+}
+#grad {
+    background-image: linear-gradient(to bottom, aliceblue, rgba(253, 247, 221, 0.92));
+    height: 350px;
+}
+#resume {
+    background-color: rgba(253, 247, 221, 0.92);
+}
+.card-title {
+    background-color: rgb(254, 254, 219);
+    text-align: center;
+    color: rgb(137, 111, 50);
+}
+
+.resume-card {
+    width: 70%;
+   height: auto;  
+   font-family: "Lucida Console", "Courier New", monospace;
+   
+}
+#projects {
+    background-color: rgba(253, 247, 221, 0.92);
+    margin-bottom: 0;
+}
+.card-deck {
+    padding-top: 100px;
+    width: 95%;
+    height: auto;
+    padding-bottom: 100px;
+    margin-bottom: 0;
+}
+
+#gradient2 {
+    background-image: linear-gradient(to bottom, rgba(253, 247, 221, 0.92), rgb(253, 210, 131));
+    height: 350px;
+    margin-top: 0px;
+}
+
+#contact {
+    height: 200px;
+    background-color: rgb(253, 210, 131);
+}
+h2 {
+    padding-left: 10%;
+    color: rgb(169, 111, 40);
+    font-family: "Lucida Console", "Courier New", monospace;
+    font-size: 5vw;
+    padding-bottom: 10px;
+
+}
+
+label {
+    color: rgb(93, 55, 10);
+}
+
+.form-group {
+    padding-right: 16%;
+    padding-left: 4%;
+    background-color: rgb(253, 210, 131);
+    padding-bottom: 50px;
+}
+
+.form-control {
+    background-color: rgb(253, 244, 230);
+    border-style: outset;
+}
