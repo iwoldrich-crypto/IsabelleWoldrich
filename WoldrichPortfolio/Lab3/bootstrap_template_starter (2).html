@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Required meta tags for responsive mobile-first design -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <title>Bootstrap Table Example | COGS 3</title>
+    
+    <!-- BOOTSTRAP 4.6.2 CSS CDN -->
+     <!--This is where you link the stylesheet for Bootstrap from the CDN library, https://getbootstrap.com/docs/4.6/getting-started/introduction/-->
+    <link rel="stylesheet" 
+          href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" 
+          xintegrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" 
+          crossorigin="anonymous">
+
+    <style>
+        /* Custom CSS to center the content and apply clean styling */
+        body {
+            /* Sets margin/padding to 0 and uses a neutral background */
+            background-color: #f8f9fa; 
+            font-family: 'Montserrat', sans-serif; /* A clear, modern font */
+            padding-top: 40px;
+        }
+        .container {
+            /* Adds padding, shadow, and rounds corners for a 'card' effect */
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 12px; 
+            background-color: white;
+        }
+        .table th {
+            /* Custom style to make table headers slightly larger and centered */
+            font-size: 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Container centers content, applies padding, and gives a clean border/shadow -->
+    <div class="container">
+        
+        <!-- Heading and Subtitle using Bootstrap spacing classes (mb = margin-bottom) -->
+        <h1 class="mb-2 text-primary text-center">COGS 3 Data Visualization</h1>
+        <p class="mb-5 text-secondary text-center">Bootstrap transforms plain HTML tables into responsive, styled components.</p>
+        
+        <!--
+            THE BOOTSTRAP TABLE
+            - class="table": Base class required for styling.
+            - class="table-striped": Adds zebra-striping (alternating row color).
+            - class="table-hover": Highlights a row when the mouse hovers over it.
+            - class="table-bordered": Adds borders around all cells and the table.
+        -->
+        <table class="table table-striped table-hover table-bordered">
+            
+            <!-- Table Header (thead) -->
+            <thead class="thead-dark">
+                <tr>
+                    <!-- scope="col" defines these as column headers for accessibility -->
+                    <th scope="col">Time Slot</th>
+                    <th scope="col">Activity (Location)</th>
+                    <th scope="col">Status</th>
+                </tr>
+            </thead>
+            
+            <!-- Table Body (tbody) -->
+            <tbody>
+                <!-- Row 1 -->
+                <tr>
+                    <th scope="row">10:00 AM</th>
+                    <td>COGS 3 Lecture (Peterson Hall)</td>
+                    <td><span class="badge badge-success">Active</span></td>
+                </tr>
+                <!-- Row 2 (Example of a merged row) -->
+                <tr>
+                    <th scope="row">1:00 PM</th>
+                    <td colspan="2" class="table-warning text-center">Lunch Break / Office Hours</td>
+                </tr>
+                <!-- Row 3 -->
+                <tr>
+                    <th scope="row">3:00 PM</th>
+                    <td>Coding Lab Session</td>
+                    <td><span class="badge badge-primary">Coding</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Example of a Bootstrap Button -->
+        <div class="text-center mt-4">
+            <button class="btn btn-info btn-lg">Generate Report</button>
+        </div>
+
+    </div>
+
+    <!-- 
+        BOOTSTRAP 4.6.2 JAVASCRIPT CDNs 
+        This bundle includes jQuery, Popper.js, and Bootstrap's own JS file.
+        Place this right before the closing </body> tag.
+    -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" 
+            xintegrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" 
+            crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" 
+            xintegrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" 
+            crossorigin="anonymous"></script>
+
+</body>
+</html>
