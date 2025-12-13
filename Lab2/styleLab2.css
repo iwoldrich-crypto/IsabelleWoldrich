@@ -1,0 +1,28 @@
+th {
+    background-color: azure; color:skyblue; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; padding: 10px; border: 8px inset rgba(135, 182, 235, 0.67); text-align: center; 
+}
+.time {
+    font-family:Verdana, Geneva, Tahoma, sans-serif; text-align: center; background-color: rgba(141, 201, 247, 0.326); color:rgba(5, 64, 158, 0.801);
+}
+tr {
+    border-style:dotted; border-color: rgba(135, 185, 235, 0.833); border-width: 3px;
+}
+h1 {
+    text-align: center; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:rgba(91, 105, 232, 0.767)
+}
+a:link {
+    color: rgba(114, 150, 241, 0.782); text-decoration: none; text-align: center;
+}
+
+a:visited {
+    color:rgba(34, 44, 133, 0.767);
+}
+a:active {
+    color:blueviolet;
+}
+a:hover {
+    color: palevioletred;
+}
+td {
+    text-align: center; font-family:'Courier New', Courier, monospace;
+}
